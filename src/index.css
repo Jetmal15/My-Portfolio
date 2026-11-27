@@ -1,19 +1,22 @@
 @import "tailwindcss";
 
-html {
-  scroll-behavior: smooth;
+@theme {
+  --color-ink: #0b1020;
+  --color-panel: #121a30;
+  --color-line: #243050;
+  --color-mist: #9aa6c4;
+  --color-accent: #7cc4ff;
 }
 
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; background: var(--color-ink); color: #e6e9f2; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.hero-in { animation: rise 0.7s ease-out both; }
+.hero-in-2 { animation: rise 0.7s 0.12s ease-out both; }
+.hero-in-3 { animation: rise 0.7s 0.24s ease-out both; }
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
-
-body {
-  margin: 0;
-  background-color: #0b1020;
-  color: #e6e9f2;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  -webkit-font-smoothing: antialiased;
+  html { scroll-behavior: auto; }
+  .hero-in, .hero-in-2, .hero-in-3 { animation: none; }
 }

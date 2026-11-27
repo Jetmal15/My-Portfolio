@@ -31,13 +31,23 @@ src/
 
 ## Status
 
-Phase 1 of 6 (project creation and initial setup) complete. `App.jsx` is only a placeholder that proves the toolchain works.
+All sections are built. Personal links, the CV, screenshots, and dates are placeholders until you add them (see below).
 
-| Phase | Scope |
-|---|---|
-| 1 | Project creation and initial setup (done) |
-| 2 | Design system, layout, reusable UI components |
-| 3 | Portfolio sections and project showcase |
-| 4 | CV, professional links, contact, functionality |
-| 5 | Responsive design, accessibility, testing |
-| 6 | GitHub publishing, documentation, Vercel deployment |
+
+## Adding your real details
+
+Edit `src/data/portfolio.js`:
+
+- `profile.email`, `profile.github`, `profile.linkedin`: set the real URLs. Until then the buttons show as disabled placeholders.
+- `profile.cv`: put your PDF in `public/assets/` and set the path, for example `/assets/Jetmal-Singh-CV.pdf`. Until then the Download CV buttons stay disabled.
+- Project `github`, `demo`, and `image` fields: add repository links, live demo links, and screenshot paths (put images in `src/assets` or `public/assets`).
+- Experience dates, certificate links, and achievements: replace the "to be added" text.
+
+The contact form validates input in the browser only. No sending service is configured, so no message is delivered. To receive messages, connect a form service later.
+
+## Deploy to Vercel
+
+1. Push the project to a GitHub repository.
+2. In Vercel choose "Add New Project" and import the repository.
+3. Framework preset: Vite. Build command `npm run build`, output directory `dist`.
+4. Deploy.
