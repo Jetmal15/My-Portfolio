@@ -1,7 +1,7 @@
 
 import profileImage from '../assets/profile.jpg'
 import resumeFile from '../assets/resume.pdf'
-import smartServicesImage from '../assets/ss.png'
+import smartServicesImage from '../assets/SS.png'
 
 /** All portfolio content. Replace the null values and "To be added" text with real details. Nothing here is invented. */
 
