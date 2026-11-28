@@ -8,7 +8,9 @@ import smartServicesImage from '../assets/SS.png'
 export const profile = {
   img: profileImage,
   name: 'Jetmal Singh',
-  headline: 'Full-Stack Developer | AI Engineer',
+  headline: 'Full-Stack Developer & AI Engineer',
+  location: 'Jamshoro, Sindh, Pakistan',
+  status: 'Open to internship opportunities',
   intro: 'I build full-stack web applications and bring AI into real software. I am a Software Engineering student who learns by shipping practical projects.',
   education: '3rd-year Software Engineering student, University of Sindh, Jamshoro',
   email: 'jetmalsing.dev@gmail.com',
@@ -18,12 +20,12 @@ export const profile = {
 }
 
 export const nav = [
+  ['Home', '#home'],
   ['About', '#about'],
-  ['Education', '#education'],
   ['Skills', '#skills'],
   ['Projects', '#projects'],
   ['Experience', '#experience'],
-  ['Resume', '#resume'],
+  ['Education', '#education'],
   ['Contact', '#contact'],
 ]
 
@@ -40,7 +42,8 @@ export const education = [
   {
     title: 'BS Software Engineering',
     place: 'University of Sindh, Jamshoro',
-    period: 'Currently in 3rd year. Dates to be added.',
+    period: 'Jan 2024 – Jan 2028',
+    status: 'Currently in 3rd year',
   },
 ]
 
@@ -84,6 +87,7 @@ export const skills = [
 export const projects = [
   {
     id: 'ai-smart-services',
+    featured: true,
     name: 'AI Smart Services',
     description:
       'A university complaint management system. Students submit complaints, departments handle them, and administrators monitor everything. AI suggests a category and priority, and people decide.',
@@ -99,38 +103,41 @@ export const projects = [
     image: smartServicesImage,
   },
   {
-  id: 'heart-disease-prediction',
-  name: 'Heart Disease Prediction',
-  description:
-    'A machine learning application that predicts heart disease risk from patient data and shows the results visually.',
-  tech: ['Python', 'Flask', 'Scikit-learn', 'React'],
-  features: [
-    'Model prediction from user input',
-    'Visualization of results',
-    'Interactive prediction dashboard',
-    'Risk assessment results',
-  ],
-  github: 'https://github.com/Jetmal15',
-  demo: 'https://example.com',
-  image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&auto=format&fit=crop',
-},
+    id: 'heart-disease-prediction',
+    name: 'Heart Disease Prediction',
+    description:
+      'A machine learning application that predicts heart disease risk from patient data and shows the results visually.',
+    tech: ['Python', 'Flask', 'Scikit-learn', 'React'],
+    features: [
+      'Model prediction from user input',
+      'Visualization of results',
+      'Interactive prediction dashboard',
+      'Risk assessment results',
+    ],
+    // Add the repository and live demo URLs here when they exist.
+    github: null,
+    demo: null,
+    image: null,
+    cover: 'heart',
+  },
   {
-  id: 'cat-dog-classification',
-  name: 'Cat and Dog Classification',
-  description:
-    'An image classification application that uses deep learning to identify whether an uploaded image contains a cat or a dog.',
-  tech: ['TensorFlow', 'Python', 'FastAPI', 'React'],
-  features: [
-    'Upload images for classification',
-    'Predict whether the image contains a cat or dog',
-    'Display prediction results',
-    'Deep learning model integration',
-  ],
-  github: 'https://github.com/Jetmal15',
-  demo: 'https://example.com',
-  image:
-    'https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=1200&auto=format&fit=crop',
-},
+    id: 'cat-dog-classification',
+    name: 'Cat and Dog Classification',
+    description:
+      'An image classification application that uses deep learning to identify whether an uploaded image contains a cat or a dog.',
+    tech: ['TensorFlow', 'Python', 'FastAPI', 'React'],
+    features: [
+      'Upload images for classification',
+      'Predict whether the image contains a cat or dog',
+      'Display prediction results',
+      'Deep learning model integration',
+    ],
+    // Add the repository and live demo URLs here when they exist.
+    github: null,
+    demo: null,
+    image: null,
+    cover: 'paw',
+  },
 ]
 
 export const caseStudy = {
@@ -164,16 +171,17 @@ export const caseStudy = {
     'Administrator monitors',
   ],
 
+  security: [
+    ['Roles enforced on the server', 'The server verifies who is signed in and what role they have, so access does not depend on the browser.'],
+    ['Separate role areas', 'Students, department staff, and administrators each get their own area of the application.'],
+    ['AI never acts alone', 'AI suggests a category and priority, but it never changes anything on its own. People make the decisions.'],
+    ['Final review', 'A security and integration review was run at the end of the build.'],
+  ],
+
   screenshots: [
     {
-      title: 'Application Dashboard',
-      image:
-        'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
-    },
-    {
-      title: 'Complaint Management Analytics',
-      image:
-        'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
+      title: 'AI Smart Services landing page',
+      image: smartServicesImage,
     },
   ],
   challenges: [
@@ -197,36 +205,46 @@ export const caseStudy = {
 
 export const experience = [
   {
-    title: 'PITP MUET Data Science Training',
-    org: 'PITP, MUET',
-    period: 'Dates to be added',
-    note: 'Details to be added.',
+    type: 'Training',
+    title: 'Data Science Trainee',
+    org: 'PITP MUET (onsite)',
+    place: 'Jamshoro, Pakistan',
+    period: 'Mar 2026 – Jun 2026',
+    points: [
+      'Cleaned data and ran exploratory data analysis on real-world datasets using Python.',
+      'Visualized findings with Matplotlib and Seaborn.',
+      'Developed and tested regression and classification models with Scikit-learn.',
+    ],
   },
   {
+    type: 'Internship',
     title: 'Full-Stack Web Development Internship',
-    org: 'Organization to be added',
-    period: 'Dates to be added',
-    note: 'Details to be added.',
+    org: null,
+    period: null,
+    points: [],
+    pending: true,
   },
   {
+    type: 'Internship',
     title: 'Internship',
     org: 'CodePro Software House',
-    period: 'Dates to be added',
-    note: 'Details to be added.',
+    period: null,
+    points: [],
+    pending: true,
   },
 ]
 
 export const certifications = [
-  {
-    title: 'Data Science Training',
-    issuer: 'PITP, MUET',
-    url: null,
-  },
-  {
-    title: 'Course or workshop to be added',
-    issuer: 'Issuer to be added',
-    url: null,
-  },
+  { title: 'Data Science Program', issuer: 'PITP MUET Jamshoro', url: null },
+  { title: 'Python Skill Up', issuer: 'GeeksforGeeks', url: null },
+  { title: 'Python for the Absolute Beginner', issuer: 'Coursera', url: null },
+  { title: 'AI for Everyone', issuer: 'Coursera', url: null },
+  { title: 'Work Smarter with Microsoft Excel', issuer: 'Coursera', url: null },
 ]
 
-export const achievements = []
+export const achievements = [
+  {
+    title: 'Prime Minister Laptop Scheme 2025',
+    note: 'Awarded for academic excellence.',
+  },
+]

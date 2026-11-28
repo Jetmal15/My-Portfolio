@@ -4,6 +4,10 @@ Portfolio website of Jetmal Singh, 3rd-year Software Engineering student (Univer
 
 **Stack:** React · Vite · JavaScript (ES6+) · Tailwind CSS 4 · Lucide React
 
+## Editing content
+
+All text, links, and images live in `src/data/portfolio.js`. Heart Disease Prediction and Cat and Dog Classification have `github: null` and `demo: null`; add the real URLs there and the buttons appear automatically. The two internship entries are marked "Details to be added" until you fill them in.
+
 ## Scripts
 
 - `npm install` – install dependencies
